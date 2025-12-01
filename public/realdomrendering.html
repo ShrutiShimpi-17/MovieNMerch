@@ -1,0 +1,20 @@
+<div class="root"></div>
+<script>
+  counter = 1;
+  setInterval(() => {
+    document.querySelector(".root").innerHTML = `<div>
+            <div>
+            <div>
+                <h1>Hello
+                    <span>
+                        Welcome
+                        <span>${counter}</span>
+                        </span>
+                    </h1>
+                </div>
+                
+                </div>
+            </div>`;
+    counter++;
+  }, 3000);
+</script>

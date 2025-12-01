@@ -1,0 +1,13 @@
+<script>
+  function myfunction(a1) {
+    let x = 10;
+    return () => {
+      return () => {
+        return () => {
+          console.log(x + a1);
+        };
+      };
+    };
+  }
+  myfunction(100)()()();
+</script>
